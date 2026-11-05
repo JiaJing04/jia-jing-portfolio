@@ -12,6 +12,23 @@ const projects: {
   links: { label: string; href: string }[];
 }[] = [
   {
+    name: "Event-Driven Order Processing",
+    desc: "Three Spring Boot services that create orders, reserve stock, and process payments through Kafka events, using saga compensation, a transactional outbox, and idempotent consumers.",
+    tags: [
+      "Java",
+      "Spring Boot",
+      "Apache Kafka",
+      "PostgreSQL",
+      "Docker",
+    ],
+    image: "/event_process.png",
+    imageAlt: "Event-Driven Order Processing architecture",
+    links: [
+      { label: "Code", href: "https://github.com/JiaJing04/Event-Driven-Order-Processing" },
+    ],
+  },
+
+  {
     name: "Academic Dashboard Website",
     desc: "A classroom analytics dashboard for tracking attendance, engagement, and at-risk students.",
     tags: [
