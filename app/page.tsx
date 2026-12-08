@@ -28,15 +28,15 @@ export default function Home() {
           </HeroReplay>
         </Panel>
 
-        <Panel id="about" label="About me" number="02" className="about">
+        <Panel id="about" label="About me" className="about">
           <AboutItems />
         </Panel>
 
-        <Panel id="experience" label="Experience" number="03" className="experience">
+        <Panel id="experience" label="Experience" className="experience">
           <Experience />
         </Panel>
 
-        <Panel id="projects" label="Projects" number="04" className="projects">
+        <Panel id="projects" label="Projects" className="projects">
           <Projects />
         </Panel>
       </main>

@@ -33,7 +33,6 @@ body { background: var(--paper); color: var(--ink); font-family: var(--font-mono
 .panel { position: relative; flex: 1; overflow: hidden; container-type: inline-size; isolation: isolate; }
 /* Bold hand-inked frame (components/InkFrame), drawn on the panel's edge. */
 .panel-border { position: absolute; inset: calc(var(--gutter) + 6px); width: calc(100% - 2 * (var(--gutter) + 6px)); height: calc(100% - 2 * (var(--gutter) + 6px)); overflow: visible; pointer-events: none; z-index: 5; }
-.panel-number { position: absolute; top: 14px; right: 34px; font-size: 19px; opacity: .75; z-index: 2; }
 
 /* ---------- icons ---------- */
 .social-links { display: flex; align-items: center; gap: 22px; font-size: 36px; }
@@ -335,7 +334,6 @@ body { background: var(--paper); color: var(--ink); font-family: var(--font-mono
   .hero-portrait { bottom: -1px; height: auto; width: min(94cqw, 46cqh); }
   .hero-last { top: auto; bottom: 8cqh; left: auto; right: 4cqw; width: 52cqw; }
   .hero-social { bottom: auto; top: calc(13cqh + 25cqw + 34px); left: 4cqw; gap: 8px; font-size: 27px; }
-  .panel-number { right: 18px; }
   .pj-sheet { padding: 16px 16px 20px; }
   .pj-close { top: 10px; right: 10px; }
 }

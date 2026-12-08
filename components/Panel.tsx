@@ -5,13 +5,11 @@ import InkFrame from "@/components/InkFrame";
 export default function Panel({
   id,
   label,
-  number,
   className = "",
   children,
 }: {
   id?: string;
   label: string;
-  number?: string;
   className?: string;
   children: ReactNode;
 }) {
@@ -19,11 +17,6 @@ export default function Panel({
     <section id={id} aria-label={label} className="panel-wrap">
       <div className={`panel ${className}`}>
         {children}
-        {number && (
-          <span className="panel-number" aria-hidden="true">
-            {number}
-          </span>
-        )}
       </div>
       <InkFrame className="panel-border" />
     </section>

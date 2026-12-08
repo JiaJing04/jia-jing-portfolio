@@ -14,11 +14,29 @@ type Entry = {
 
 const entries: Entry[] = [
   {
-    name: "SMK Sultan Omar",
-    logo: "/logos/smk.jpg",
-    role: "high school · science stream",
-    dates: "2017 – 2021",
-    notes: ["SPM 10A+.", "School Prefect"],
+    name: "Ant International",
+    logo: "/logos/ant.png",
+    role: "SRE intern · fund risk",
+    dates: "nov 2025 – feb 2026",
+    notes: [
+      "Tuned Hong Kong risk-check rules, reducing unnecessary alerts.",
+      "Migrated 50+ SQL rules to Java Spring Boot.",
+      "Built an AI-assisted migration workflow with MCP + ReAct agents.",
+    ],
+  },
+  {
+    name: "Monash University",
+    logo: "/logos/monash.png",
+    role: "bachelor of computer science",
+    dates: "2023 – 2026",
+    notes: ["CGPA 3.95 / 4.00 First Class Honours.", "Student Mentor of School of IT", "Full scholarship."],
+  },
+  {
+    name: "Sunway College",
+    logo: "/logos/sunway.png",
+    role: "monash university foundation year",
+    dates: "2022 – 2023",
+    notes: ["Math, ICT, Physics and English.", "CGPA 4.00 / 4.00.", "Full scholarship."],
   },
   {
     name: "JPA Scholar",
@@ -31,29 +49,11 @@ const entries: Entry[] = [
     ],
   },
   {
-    name: "Sunway College",
-    logo: "/logos/sunway.png",
-    role: "monash university foundation year",
-    dates: "2022 – 2023",
-    notes: ["Math, ICT, Physics and English.", "CGPA 4.00 / 4.00.", "Full scholarship."],
-  },
-  {
-    name: "Monash University",
-    logo: "/logos/monash.png",
-    role: "bachelor of computer science",
-    dates: "2023 – 2026",
-    notes: ["CGPA 3.95 / 4.00 First Class Honours.", "Student Mentor of School of IT", "Full scholarship."],
-  },
-  {
-    name: "Ant International",
-    logo: "/logos/ant.png",
-    role: "SRE intern · fund risk",
-    dates: "nov 2025 – feb 2026",
-    notes: [
-      "Tuned Hong Kong risk-check rules, reducing unnecessary alerts.",
-      "Migrated 50+ SQL rules to Java Spring Boot.",
-      "Built an AI-assisted migration workflow with MCP + ReAct agents.",
-    ],
+    name: "SMK Sultan Omar",
+    logo: "/logos/smk.jpg",
+    role: "high school · science stream",
+    dates: "2017 – 2021",
+    notes: ["SPM 10A+.", "School Prefect"],
   },
 ];
 
