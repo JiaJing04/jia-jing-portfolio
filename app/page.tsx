@@ -1,32 +1,47 @@
-import DeveloperWorld from "@/components/DeveloperWorldLoader";
+import AboutItems from "@/components/AboutItems";
+import CrayonText from "@/components/CrayonText";
+import Experience from "@/components/Experience";
+import FaceOutro from "@/components/FaceOutro";
+import HeroPortrait from "@/components/HeroPortrait";
+import HeroReplay from "@/components/HeroReplay";
+import Opening from "@/components/Opening";
+import Panel from "@/components/Panel";
+import Projects from "@/components/Projects";
+import SocialLinks from "@/components/SocialLinks";
+import TypedText from "@/components/TypedText";
 
 export default function Home() {
   return (
-    <main className="home-page max-w-[1200px] mx-auto px-6 sm:px-10 lg:px-12">
-      <section className="min-h-[calc(100vh-90px)] flex flex-col items-center pt-16 sm:pt-20">
-        
-        {/* Hero text */}
-        <div className="text-center max-w-[700px]">
-          {/* <p className="mb-5 text-[12px] sm:text-[13px] font-medium uppercase tracking-[0.14em] text-ink-soft">
-            Software Developer
-          </p> */}
+    <>
+      <main>
+        <Opening />
 
-          <h1 className="font-heading font-medium text-[clamp(42px,7vw,72px)] leading-[1.05] tracking-[-0.03em]">
-            Hi, I&apos;m Jia Jing.
-          </h1>
+        <Panel id="hero" label="Introduction" className="hero">
+          <h1 className="sr-only">Hi, I&apos;m Hew Jia Jing</h1>
+          <HeroReplay>
+            <TypedText text="hi, i'm" delay={300} decorative className="hero-hi" />
+            <CrayonText text="JIA JING" id="crayon-first" className="hero-first" />
+            <TypedText text="cs grad @ monash" delay={1200} keepCaret className="hero-sub" />
+            <HeroPortrait />
+            <CrayonText text="HEW" id="crayon-last" className="hero-last" />
+            <SocialLinks className="hero-social" />
+          </HeroReplay>
+        </Panel>
 
-          <p className="mt-6 text-[15px] sm:text-[16px] leading-relaxed text-ink-soft max-w-[500px] mx-auto">
-            Computer Science graduate from Monash University, focused on backend
-            development and building practical software.
-          </p>
+        <Panel id="about" label="About me" number="02" className="about">
+          <AboutItems />
+        </Panel>
 
-        </div>
+        <Panel id="experience" label="Experience" number="03" className="experience">
+          <Experience />
+        </Panel>
 
-        {/* 3D developer world */}
-        <div className="w-full mt-8 sm:mt-4">
-          <DeveloperWorld />
-        </div>
-      </section>
-    </main>
+        <Panel id="projects" label="Projects" number="04" className="projects">
+          <Projects />
+        </Panel>
+      </main>
+
+      <FaceOutro />
+    </>
   );
 }
